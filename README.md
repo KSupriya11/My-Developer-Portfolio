@@ -10,7 +10,7 @@ A farmer-to-buyer marketplace developed to connect farmers directly with buyers.
 
 🔗 [View Project](https://github.com/KSupriya11/KissanConnect)
 
-### 3. E-Commerce Frontend
+### 3. PulsePointFrontend
 An online shopping interface focused on product presentation and user-friendly design.
 
 🔗 [View Project](https://github.com/KSupriya11/PulsePoint)
