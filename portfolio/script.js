@@ -26,20 +26,4 @@ function updateJourney(){
 }
 addEventListener('scroll',updateJourney,{passive:true});addEventListener('resize',updateJourney);updateJourney();
 
-// Contact form: sends with Formspree once you put your form ID in index.html; until then it opens your email app.
-const form=document.getElementById('form'),status=form.querySelector('.status');
-form.addEventListener('submit',async e=>{
-  e.preventDefault();
-  const d=new FormData(form);
-  if(form.action.includes('YOUR_FORM_ID')){
-    const body=encodeURIComponent(d.get('message')+'\n\n'+d.get('name')+' ('+d.get('email')+')');
-    location.href='mailto:supriya2005k@gmail.com?subject='+encodeURIComponent('Portfolio message from '+d.get('name'))+'&body='+body;
-    return;
-  }
-  try{
-    const res=await fetch(form.action,{method:'POST',body:d,headers:{Accept:'application/json'}});
-    if(res.ok){form.reset();status.textContent='Thank you. Your message was sent.'}
-    else status.textContent='The message could not be sent. Please email me directly.';
-  }catch{status.textContent='No connection. Please try again or email me directly.'}
-});
 document.getElementById('year').textContent=new Date().getFullYear();
