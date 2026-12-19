@@ -36,9 +36,7 @@ h3 {
   font-weight: 400;
   line-height: 1.1;
 }
-.name{
-  font-family:Metal Mania;
-  font-weight:600;
+
 /* keep landing look, use the serif from your design */
 .landing-title {
   font-family: var(--serif);
