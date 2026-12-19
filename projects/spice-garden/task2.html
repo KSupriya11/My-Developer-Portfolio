@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Spice Garden | Restaurant</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="task2.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+      <div class="logo"><span>SPICE</span> GARDEN</div>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="welcome">WELCOME TO SPICE GARDEN</p>
+
+          <h1>
+            A Taste Worth<br />
+            Remembering
+          </h1>
+
+          <p class="hero-description">
+            Experience delicious food, warm hospitality and an elegant dining
+            atmosphere.
+          </p>
+
+          <a href="#menu" class="primary-btn"> EXPLORE MENU </a>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section class="about section" id="about">
+        <div class="about-image">
+          <div class="image-box">
+            <img
+              src="https://img.magnific.com/free-photo/restaurant-interior_1127-3394.jpg?semt=ais_hybrid&w=740&q=80"
+            />
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="label">OUR STORY</p>
+
+          <h2>
+            Crafted With<br />
+            Passion
+          </h2>
+
+          <p>
+            Welcome to Spice Garden, where traditional flavours meet modern
+            culinary creativity.
+          </p>
+
+          <p>
+            Every dish is prepared using carefully selected ingredients and
+            served with love. Our goal is to create an unforgettable experience
+            for every guest.
+          </p>
+
+          <a href="#menu" class="secondary-btn"> DISCOVER MORE </a>
+        </div>
+      </section>
+
+      <!-- ================= MENU ================= -->
+      <section class="menu section" id="menu">
+        <div class="section-heading">
+          <p class="label">OUR MENU</p>
+
+          <h2>Chef's Specialities</h2>
+
+          <p>A carefully selected collection of our most loved dishes.</p>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Food Card 1 -->
+          <article class="food-card">
+            <div class="food-image pizza">
+              <span>🍕</span>
+              <img
+                src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_366/RX_THUMBNAIL/IMAGES/VENDOR/2024/6/26/d112a6d7-d173-4ca7-a5ee-40f845719d18_722146.JPG"
+              />
+            </div>
+
+            <div class="food-info">
+              <div class="food-title">
+                <h3>Italian Pizza</h3>
+                <span>₹299</span>
+              </div>
+
+              <p>
+                Crispy crust with fresh vegetables, herbs and melted cheese.
+              </p>
+            </div>
+          </article>
+
+          <!-- Food Card 2 -->
+          <article class="food-card">
+            <div class="food-image burger">
+              <span>🍔</span>
+
+              <img
+                src="data:image/jpeg;base64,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"
+              />
+            </div>
+
+            <div class="food-info">
+              <div class="food-title">
+                <h3>Classic Burger</h3>
+                <span>₹199</span>
+              </div>
+
+              <p>
+                Juicy grilled patty with fresh vegetables and special sauce.
+              </p>
+            </div>
+          </article>
+
+          <!-- Food Card 3 -->
+          <article class="food-card">
+            <div class="food-image pasta">
+              <span>🍝</span>
+              <img
+                src="https://skinnyspatula.com/wp-content/uploads/2022/10/Creamy_Garlic_Chicken_Pasta_0-735x735.jpg"
+                alt="Creamy Pasta"
+              />
+            </div>
+
+            <div class="food-info">
+              <div class="food-title">
+                <h3>Creamy Pasta</h3>
+                <span>₹249</span>
+              </div>
+
+              <p>
+                Delicious pasta prepared with creamy sauce, herbs and parmesan.
+              </p>
+            </div>
+          </article>
+
+          <!-- Food Card 4 -->
+          <article class="food-card">
+            <div class="food-image noodles">
+              <span>🍜</span>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTencXo-DV1-f_4kwCU9cdcQ0lrGTl8JQ1HgfmMuIpIw-h9n5r5YqgUlP3K&s=1024"
+                alt="Spicy Noodles"
+              />
+            </div>
+
+            <div class="food-info">
+              <div class="food-title">
+                <h3>Spicy Noodles</h3>
+                <span>₹179</span>
+              </div>
+
+              <p>
+                Stir-fried noodles with vegetables and our signature spicy
+                sauce.
+              </p>
+            </div>
+          </article>
+
+          <!-- Food Card 5 -->
+          <article class="food-card">
+            <div class="food-image biryani">
+              <span>🍛</span>
+              <img
+                src="https://img.freepik.com/premium-photo/traditional-chicken-biryani-aromatic-indian-cuisine-food_1124848-123286.jpg?w=2000"
+                alt="Special Biryani"
+              />
+            </div>
+
+            <div class="food-info">
+              <div class="food-title">
+                <h3>Special Biryani</h3>
+                <span>₹299</span>
+              </div>
+
+              <p>
+                Aromatic basmati rice cooked with authentic spices and herbs.
+              </p>
+            </div>
+          </article>
+
+          <!-- Food Card 6 -->
+          <article class="food-card">
+            <div class="food-image cake">
+              <span>🍰</span>
+              <img
+                src="https://sallysbakingaddiction.com/wp-content/uploads/2013/04/triple-chocolate-cake-4.jpg"
+                alt="Chocolate Cake"
+              />
+            </div>
+
+            <div class="food-info">
+              <div class="food-title">
+                <h3>Chocolate Cake</h3>
+                <span>₹149</span>
+              </div>
+
+              <p>Rich chocolate cake with a smooth and creamy finish.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= RESERVATION ================= -->
+      <section class="reservation section" id="reservation">
+        <div class="reservation-container">
+          <div class="reservation-content">
+            <p class="label">RESERVE YOUR TABLE</p>
+
+            <h2>
+              Make Your<br />
+              Reservation
+            </h2>
+
+            <p>
+              Planning a special dinner? Reserve your table and enjoy a
+              memorable evening with us.
+            </p>
+          </div>
+
+          <form class="reservation-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Your name" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="Your email" />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="Your phone number" />
+            </div>
+
+            <div class="form-group">
+              <label for="date">Date</label>
+              <input type="date" id="date" />
+            </div>
+
+            <div class="form-group">
+              <label for="time">Time</label>
+
+              <select id="time">
+                <option>Select Time</option>
+                <option>12:00 PM</option>
+                <option>01:00 PM</option>
+                <option>07:00 PM</option>
+                <option>08:00 PM</option>
+                <option>09:00 PM</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="guests">Guests</label>
+
+              <select id="guests">
+                <option>Select Guests</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5+ Guests</option>
+              </select>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="message"> Special Request </label>
+
+              <textarea
+                id="message"
+                placeholder="Any special request?"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="reserve-btn">RESERVE TABLE</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="contact section" id="contact">
+        <div class="section-heading">
+          <p class="label">GET IN TOUCH</p>
+
+          <h2>Visit Us</h2>
+
+          <p>We'd love to welcome you to Spice Garden.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon">⌖</div>
+
+            <h3>Location</h3>
+
+            <p>
+              12 Garden Street<br />
+              Chennai, Tamil Nadu
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">☎</div>
+
+            <h3>Phone</h3>
+
+            <p>
+              +91 98765 43210<br />
+              +91 91234 56789
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">✉</div>
+
+            <h3>Email</h3>
+
+            <p>hello@spicegarden.com</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">◷</div>
+
+            <h3>Opening Hours</h3>
+
+            <p>
+              Monday - Sunday<br />
+              11:00 AM - 10:30 PM
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="logo"><span>SPICE</span> GARDEN</div>
+
+      <p>Fine food. Beautiful moments. Unforgettable experiences.</p>
+
+      <div class="footer-line"></div>
+
+      <small> © 2026 Spice Garden. All Rights Reserved. </small>
+    </footer>
+  </body>
+</html>
