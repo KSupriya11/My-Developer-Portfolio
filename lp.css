@@ -66,7 +66,7 @@ body {
   bottom: 0;
 
   width: clamp(420px, 65vw, 850px);
-  height: 100vh;
+  height: 50vh;
 
   display: flex;
   justify-content: flex-end;
