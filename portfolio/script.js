@@ -45,4 +45,4 @@ updateJourney();
 document.getElementById("year").textContent = new Date().getFullYear();
 setTimeout(() => {
   document.querySelector(".landing-screen").classList.add("hide");
-}, 3000);
+}, 2000);
