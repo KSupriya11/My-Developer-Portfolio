@@ -7,28 +7,34 @@
   --serif: "DM Serif Display", Georgia, serif;
   --sans: Inter, system-ui, sans-serif;
 }
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 70px;
   height: auto;
 }
+
 body {
   height: auto;
   background: var(--navy);
   color: var(--ink);
   font: 400 1.0625rem/1.65 var(--sans);
 }
+
 body.locked {
   overflow: hidden;
   height: 100%;
 }
+
 a {
   color: inherit;
 }
+
 :focus-visible {
   outline: 2px solid #fff;
   outline-offset: 3px;
 }
+
 h1,
 h2,
 h3 {
@@ -37,28 +43,36 @@ h3 {
   line-height: 1.1;
 }
 
-/* keep landing look, use the serif from your design */
+/* Landing Screen */
+
 .landing-title {
   font-family: var(--serif);
   font-weight: 400;
   letter-spacing: -0.02em;
 }
+
 .landing-caption {
   font-family: var(--serif);
 }
+
 .landing-screen {
   transition:
     transform 0.9s cubic-bezier(0.7, 0, 0.2, 1),
     opacity 0.6s ease 0.3s;
 }
+
 .landing-screen.hide {
   transform: translateY(-100%);
   opacity: 0;
   pointer-events: none;
 }
+
 .landing-screen.gone {
   display: none;
 }
+
+/* Navigation */
+
 .nav {
   position: sticky;
   top: 0;
@@ -70,19 +84,23 @@ h3 {
   background: rgba(6, 16, 41, 0.95);
   border-bottom: 1px solid var(--line);
 }
+
 .logo {
   font-family: var(--serif);
   font-size: 1.4rem;
   text-decoration: none;
 }
+
 nav a {
   margin-left: 1.8rem;
   text-decoration: none;
   color: var(--muted);
 }
+
 nav a:hover {
   color: #fff;
 }
+
 .menu-btn {
   display: none;
   background: none;
@@ -92,15 +110,22 @@ nav a:hover {
   border-radius: 4px;
   font: inherit;
 }
+
+/* General Sections */
+
 section:not(.landing-screen) {
   padding: 6rem 6vw;
   max-width: 1200px;
   margin: auto;
 }
+
 section h2 {
   font-size: clamp(2.2rem, 5vw, 3.2rem);
   margin-bottom: 2rem;
 }
+
+/* Hero */
+
 .hero {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
@@ -108,29 +133,38 @@ section h2 {
   gap: 3rem;
   min-height: calc(100vh - 62px);
 }
+
 .hero-text {
   max-width: 36rem;
 }
+
 .hero-text .hello {
   font-size: clamp(3rem, 7vw, 5rem);
 }
+
 .lead {
   font-size: 1.25rem;
   margin-bottom: 1rem;
 }
+
 .hero-text p {
   color: var(--muted);
   margin-bottom: 1rem;
 }
+
 .hero-text .lead {
   color: var(--ink);
 }
+
+/* Buttons */
+
 .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.8rem;
   margin-top: 1.5rem;
 }
+
 .btn {
   display: inline-block;
   padding: 0.75rem 1.5rem;
@@ -144,18 +178,24 @@ section h2 {
     background 0.2s,
     color 0.2s;
 }
+
 .btn:hover {
   background: var(--ink);
   color: var(--navy);
 }
+
 .btn.primary {
   background: var(--ink);
   color: var(--navy);
 }
+
 .btn.primary:hover {
   background: transparent;
   color: var(--ink);
 }
+
+/* Project Cards */
+
 .project {
   background: var(--navy-2);
   border: 1px solid var(--line);
@@ -169,18 +209,22 @@ section h2 {
     box-shadow 0.3s,
     border-color 0.3s;
 }
+
 .project:hover {
   transform: scale(1.06);
   box-shadow: 0 22px 45px rgba(0, 0, 0, 0.45);
   border-color: #fff;
   z-index: 2;
 }
+
 .project h3 {
   font-size: 1.8rem;
 }
+
 .project p {
   color: var(--muted);
 }
+
 .tags {
   list-style: none;
   padding: 0;
@@ -188,25 +232,32 @@ section h2 {
   flex-wrap: wrap;
   gap: 0.5rem;
 }
+
 .tags li {
   padding: 0.2rem 0.8rem;
   border: 1px solid var(--line);
   border-radius: 999px;
   font-size: 0.85rem;
 }
+
 .links {
   margin-top: auto;
   padding-top: 0.8rem;
   display: flex;
   gap: 1.4rem;
 }
+
 .links a {
   font-weight: 500;
   text-underline-offset: 4px;
 }
+
 .more {
   margin-top: 2rem;
 }
+
+/* Footer */
+
 footer {
   text-align: center;
   padding: 2rem;
@@ -214,46 +265,14 @@ footer {
   color: var(--muted);
   font-size: 0.9rem;
 }
-@media (max-width: 800px) {
-  .menu-btn {
-    display: block;
-  }
-  nav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    background: var(--navy);
-    padding: 1rem 6vw;
-    border-bottom: 1px solid var(--line);
-  }
-  nav.open {
-    display: flex;
-    flex-direction: column;
-  }
-  nav a {
-    margin: 0.6rem 0;
-  }
-  .hero {
-    grid-template-columns: 1fr;
-    min-height: auto;
-    padding-top: 3rem;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  * {
-    transition: none !important;
-  }
-}
+
+/* Hero Image */
 
 .hero-photo {
   display: flex;
   justify-content: center;
 }
+
 .frame {
   width: min(100%, 380px);
   aspect-ratio: 4/5;
@@ -265,10 +284,14 @@ footer {
   background: radial-gradient(circle at 50% 28%, #16296a, var(--navy-2) 72%);
   overflow: hidden;
 }
+
 .frame img {
   width: 92%;
   display: block;
 }
+
+/* Skills */
+
 .skills {
   list-style: none;
   padding: 0;
@@ -278,6 +301,7 @@ footer {
   justify-content: space-between;
   gap: 2.6rem 1.5rem;
 }
+
 .skills li {
   width: calc((100% - 4.5rem) / 4);
   display: flex;
@@ -292,23 +316,32 @@ footer {
     transform 0.25s,
     border-color 0.25s;
 }
+
 .skills li:hover {
   transform: translateY(-6px) scale(1.06);
   border-color: #fff;
 }
+
 .skills img {
   width: 60px;
   height: 60px;
 }
+
+/* Projects Layout */
+
 .projects {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 2rem;
 }
+
 .projects .project {
   width: calc((100% - 4rem) / 3);
 }
+
+/* Timeline */
+
 .timeline {
   list-style: none;
   padding: 0;
@@ -318,6 +351,7 @@ footer {
   gap: 2.4rem;
   max-width: 56rem;
 }
+
 .timeline::before,
 .timeline::after {
   content: "";
@@ -327,15 +361,18 @@ footer {
   width: 2px;
   transform: translateX(-50%);
 }
+
 .timeline::before {
   bottom: 0;
   background: var(--line);
 }
+
 .timeline::after {
   height: var(--fill, 0%);
   background: var(--ink);
   transition: height 0.15s linear;
 }
+
 .timeline li {
   position: relative;
   width: calc(50% - 2.6rem);
@@ -348,19 +385,23 @@ footer {
     transform 0.7s ease,
     border-color 0.5s;
 }
+
 .timeline li:nth-child(odd) {
   justify-self: start;
   transform: translateX(-44px);
 }
+
 .timeline li:nth-child(even) {
   justify-self: end;
   transform: translateX(44px);
 }
+
 .timeline li.on {
   opacity: 1;
   transform: none;
   border-color: #3a5099;
 }
+
 .timeline li::before {
   content: "";
   position: absolute;
@@ -375,28 +416,37 @@ footer {
     border-color 0.4s,
     box-shadow 0.4s;
 }
+
 .timeline li:nth-child(odd)::before {
   right: calc(-2.6rem - 10px);
 }
+
 .timeline li:nth-child(even)::before {
   left: calc(-2.6rem - 10px);
 }
+
 .timeline li.on::before {
   background: var(--ink);
   border-color: var(--ink);
   box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.12);
 }
+
 .timeline h3 {
   font-size: 1.5rem;
   margin-bottom: 0.4rem;
 }
+
 .timeline p {
   color: var(--muted);
 }
+
+/* Contact */
+
 .sub {
   color: var(--muted);
   margin: -1rem 0 2.5rem;
 }
+
 .contact-links {
   list-style: none;
   padding: 0;
@@ -405,9 +455,11 @@ footer {
   flex-wrap: wrap;
   gap: 1.5rem;
 }
+
 .contact-links li {
   flex: 1 1 240px;
 }
+
 .contact-links a {
   display: block;
   padding: 1.7rem 1.8rem;
@@ -418,10 +470,12 @@ footer {
     transform 0.25s,
     border-color 0.25s;
 }
+
 .contact-links a:hover {
   transform: translateY(-6px);
   border-color: #fff;
 }
+
 .contact-links strong {
   display: block;
   font-family: var(--serif);
@@ -429,14 +483,14 @@ footer {
   font-size: 1.6rem;
   margin-bottom: 0.3rem;
 }
+
 .contact-links span {
   color: var(--muted);
   font-size: 0.95rem;
   word-break: break-all;
 }
-/* ==============================
-   EXPERIENCE SECTION
-================================ */
+
+/* Experience Section */
 
 #experience {
   padding-top: 5rem;
@@ -479,9 +533,7 @@ footer {
   line-height: 1.7;
 }
 
-/* ==============================
-   ACHIEVEMENTS SECTION
-================================ */
+/* Achievements Section */
 
 #achievements {
   padding-top: 5rem;
@@ -524,61 +576,107 @@ footer {
   line-height: 1.7;
 }
 
-/* ==============================
-   RESPONSIVE DESIGN
-================================ */
+/* Responsive Design */
 
 @media (max-width: 800px) {
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--navy);
+    padding: 1rem 6vw;
+    border-bottom: 1px solid var(--line);
+  }
+
+  nav.open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  nav a {
+    margin: 0.6rem 0;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-top: 3rem;
+  }
+
   #experience .project,
   #achievements .project {
     width: 100%;
   }
-}
-@media (max-width: 1000px) {
-  .projects .project {
-    width: calc((100% - 2rem) / 2);
-  }
-}
-@media (max-width: 800px) {
+
   section:not(.landing-screen) {
     padding: 4rem 6vw;
   }
+
   .hero-photo {
     order: -1;
   }
+
   .frame {
     width: min(100%, 300px);
   }
+
   .skills li {
     width: calc((100% - 1.5rem) / 2);
   }
+
   .timeline {
     padding-left: 2.2rem;
   }
+
   .timeline::before,
   .timeline::after {
     left: 6px;
   }
+
   .timeline li {
     width: auto;
     justify-self: stretch !important;
     transform: translateY(26px) !important;
   }
+
   .timeline li.on {
     transform: none !important;
   }
+
   .timeline li:nth-child(odd)::before,
   .timeline li:nth-child(even)::before {
     left: calc(-2.2rem - 1px);
     right: auto;
   }
 }
+
+@media (max-width: 1000px) {
+  .projects .project {
+    width: calc((100% - 2rem) / 2);
+  }
+}
+
 @media (max-width: 600px) {
   .projects .project {
     width: 100%;
   }
 }
+
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+
   .timeline li {
     opacity: 1;
     transform: none !important;
