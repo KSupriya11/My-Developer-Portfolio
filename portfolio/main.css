@@ -155,31 +155,129 @@ section h2 {
   background: transparent;
   color: var(--ink);
 }
-.project {
+/* ==============================
+   PROJECTS SECTION
+================================ */
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.projects .project {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+
   background: var(--navy-2);
   border: 1px solid var(--line);
   border-top: 4px solid var(--ink);
   padding: 2rem;
+
   display: flex;
   flex-direction: column;
   gap: 1rem;
+
   transition:
     transform 0.3s,
     box-shadow 0.3s,
     border-color 0.3s;
 }
+
 .project:hover {
-  transform: scale(1.06);
-  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.45);
+  transform: translateY(-8px);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.4);
   border-color: #fff;
-  z-index: 2;
 }
+
 .project h3 {
   font-size: 1.8rem;
 }
+
 .project p {
   color: var(--muted);
 }
+
+.tags {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tags li {
+  padding: 0.2rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.links {
+  margin-top: auto;
+  padding-top: 0.8rem;
+  display: flex;
+  gap: 1.4rem;
+}
+
+.links a {
+  font-weight: 500;
+  text-underline-offset: 4px;
+}
+
+.more {
+  margin-top: 2rem;
+}
+
+/* ==============================
+   EXPERIENCE SECTION
+================================ */
+
+#experience .projects {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+#experience .project {
+  border-top: 4px solid #fff;
+}
+
+/* ==============================
+   ACHIEVEMENTS SECTION
+================================ */
+
+#achievements .projects {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+#achievements .project {
+  border-top: 4px solid #fff;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1000px) {
+  .projects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  section:not(.landing-screen) {
+    padding: 4rem 6vw;
+  }
+}
+
+@media (max-width: 600px) {
+  .projects,
+  #experience .projects,
+  #achievements .projects {
+    grid-template-columns: 1fr;
+  }
+}
+
 .tags {
   list-style: none;
   padding: 0;
